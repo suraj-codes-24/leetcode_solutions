@@ -3,23 +3,24 @@ public:
     string resultingString(string s) {
         stack<char> st;
 
-        int n = s.size();
-        for(int i = 0; i < n; i++) {
-            if(st.empty())st.push(s[i]);
-            else if ((st.top() - 'a' == s[i] - 'a' + 1) || (st.top() - 'a' == s[i] - 'a' - 1) || (st.top() == 'a' && s[i] == 'z') || (st.top() == 'z' && s[i] == 'a')){
+        for(char c : s) {
+            if(!st.empty() && (abs(st.top() - c) == 1 || abs(st.top() - c) == 25)) {
                 st.pop();
             }
-            else{
-                st.push(s[i]);
+            else {
+                st.push(c);
             }
         }
-        string ans="";
-        while(!st.empty()){
-            ans.push_back(st.top());
+
+        string ans = "";
+
+        while(!st.empty()) {
+            ans += st.top();
             st.pop();
         }
-        reverse(ans.begin(),ans.end());
+
+        reverse(ans.begin(), ans.end());
+
         return ans;
-        
     }
 };
