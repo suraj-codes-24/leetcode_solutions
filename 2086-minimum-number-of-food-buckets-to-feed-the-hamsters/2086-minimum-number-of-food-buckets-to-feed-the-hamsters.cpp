@@ -15,7 +15,10 @@ public:
             }
             else if(i == n-1){
                 if(hamsters[i] == hamsters[i - 1]) return -1;
-                else if( hamsters [i - 1] == '.') count += 1;
+                else if( hamsters [i - 1] == '.') {
+                    count += 1;
+                    hamsters[i - 1] = 'F';
+                }
             }
             else if(hamsters[i+1] == hamsters[i] && hamsters[i] == hamsters[i-1]) return -1;
 
