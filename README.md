@@ -402,6 +402,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -423,6 +424,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Design
 |  |
 | ------- |
