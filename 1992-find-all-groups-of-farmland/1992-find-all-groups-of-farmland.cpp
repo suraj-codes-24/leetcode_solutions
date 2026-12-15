@@ -18,6 +18,7 @@ public:
                         q.pop();
                         if(r*n+c>maxm){
                             longest_idx={r,c};
+                            maxm=r*n+c;
                         }
 
                         for(auto [dr,dc]:dir){
