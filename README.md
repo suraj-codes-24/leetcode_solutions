@@ -165,6 +165,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3718-smallest-missing-multiple-of-k](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -218,6 +219,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3524-find-x-value-of-array-i](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Matrix
