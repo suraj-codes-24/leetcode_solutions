@@ -496,6 +496,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | ------- |
 | [0060-permutation-sequence](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0060-permutation-sequence) |
 | [0189-rotate-array](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0368-largest-divisible-subset) |
 | [0447-number-of-boomerangs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0447-number-of-boomerangs) |
 | [0486-predict-the-winner](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0486-predict-the-winner) |
@@ -1149,4 +1150,8 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
