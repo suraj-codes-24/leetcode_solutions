@@ -1,7 +1,6 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        unordered_map<int,int>mp;
         vector<int>freq(101,0);
         for(auto x:bulbs){
             freq[x]++;
