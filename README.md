@@ -169,6 +169,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3742-maximum-path-score-in-a-grid) |
+| [3842-toggle-light-bulbs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -287,6 +288,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Depth-First Search
 |  |
@@ -586,6 +588,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3718-smallest-missing-multiple-of-k](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
@@ -814,6 +817,7 @@ Check the `logs/history.log` file for a detailed record of processed submissions
 | [3360-stone-removal-game](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/suraj-codes-24/leetcode_solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 ## Stack
 |  |
